@@ -173,9 +173,16 @@ Beispiele:
 
 | Stücksignatur (im Text / als KBA-Verweis) | Bestand (in der Lit-DB) |
 |---|---|
-| StA Marburg A 3a/307a, acc. 1962/12 | Hessisches Staatsarchiv Marburg, Bestand A 3a |
+| StA Marburg A 3a/307a, acc. 1962/12 | Universitätsarchiv Marburg, Bestand 307a (Theologische Fakultät) |
+| EZA Berlin, Best. 7/384 | Evangelisches Zentralarchiv in Berlin, Bestand EZA 7 |
+| Staatsarchiv Aargau, CA.0001/0815/01 | Staatsarchiv Aargau, Bestand CA.0001 (Aargauisches Versicherungsamt) |
 | Universitätsarchiv VIII 5, 3 Schmidt, Karl Ludwig | Staatsarchiv Basel-Stadt, Universitätsarchiv VIII 5 |
-| (ganzer Nachlass) | Bultmann-Nachlaß, UB Tübingen |
+| (ganzer Nachlass) | Nachlass Rudolf Bultmann, UB Tübingen |
+
+Der Bestand steht nicht immer dort, wo die gedruckte Signatur es vermuten lässt:
+Bestand 307a führt das **Universitätsarchiv** Marburg, das als Depositum im
+Hessischen Staatsarchiv liegt — darum zitiert die Edition «StA Marburg».
+Welcher Bestand gemeint ist, sagt das Findmittel des Archivs, nicht die Signatur.
 
 Verweise auf einzelne Archivobjekte laufen über die KBA-Verknüpfung mit
 `<ref type="kba-objects-id">`, siehe
@@ -186,6 +193,19 @@ Verweise auf einzelne Archivobjekte laufen über die KBA-Verknüpfung mit
 | Bibl Typ | Archivbestand |
 | Provenienz | z.B. Nachlasser (damit kann dieser Eintrag mit einem Akteur verknüpft werden) |
 | Titel | Titel im Archiv |
-| Archiv | Name des Archivs |
+| Archiv | Name des Archivs; nach Möglichkeit mit einem Akteur verknüpft, damit das Archiv im Register auffindbar ist und seine Abkürzung dort aufgelöst wird |
 | URL | Link auf den Bestand oder das Archiv |
 | Signatur | Bestandssignatur (nicht Stück-/Aktensignatur) |
+| Kommentar | intern: woher Titel, Laufzeit und Signatur belegt sind (Findmittel-URL, Vorwort des Bandes). Erscheint nicht in der Ausgabe. |
+
+Autorisiert wird, wenn Titel, Signatur und — soweit das Findmittel sie nennt —
+die Laufzeit belegt sind; der Beleg steht im Kommentar. Als Beleg gilt das
+Online-Findmittel des Archivs ebenso wie die Edition selbst: Vorworte und
+Anmerkungen nennen den Bestand oft genauer als der Nachweis an der Stelle.
+Beispiele: [Theologische Fakultät Marburg](https://meta.karl-barth.ch/bibls/8058),
+[Kirchenkampfsammlung LKA Bielefeld](https://meta.karl-barth.ch/bibls/8060),
+[Aargauisches Versicherungsamt](https://meta.karl-barth.ch/bibls/8067).
+
+Wie im XML auf einen Bestandseintrag verwiesen wird und was gilt, solange es
+keinen gibt, steht unter
+[Textelemente → Querverweise, «Archiv-Verweise»](../textelemente/querverweise.md#archiv-verweise).

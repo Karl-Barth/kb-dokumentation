@@ -12,7 +12,8 @@
 | KBA-Signatur bei der Erfassung | `<idno type="kba-objects-identifier">` | wird in die `<ref>`-Form umgewandelt |
 | Externe URL | `<ref type="url" target="https://…">` | externer Link (neuer Tab) |
 | Vorlage | `<ref corresp="B">Mskr.</ref>` | Pop-up mit Vorlagen-Info aus teiHeader |
-| Archiv ohne Zugang | `<bibl type="archival">` | keine Darstellung (nur Metadaten) |
+| Archivalie, kein Bestandseintrag | `<bibl type="archival">` | Klartext, kein Literatur-Pop-up |
+| Archivalie mit Bestandseintrag | `<bibl corresp="kbga-bibls-…">` | Pop-up mit den Bestandsangaben |
 
 Für Bibelstellen siehe [Textelemente → Bibelstellen](bibelstellen.md).
 Für Vorlagen-Verweise in textkritischen Anmerkungen siehe
@@ -150,11 +151,35 @@ Links auf externe Webseiten beginnen mit `https://`:
 <ref type="url" target="https://www.jacomet.ch/…">www.andijacomet.ch</ref>
 ```
 
-## Archiv-Verweise (`<bibl type="archival">`)
+## Archiv-Verweise
 
-Verweise auf Archive, zu denen kein digitaler Zugang besteht, werden mit
-`<bibl type="archival">` erfasst. Sie werden im Browser nicht dargestellt:
+Für Archivalien gibt es zwei Formen. Welche gilt, hängt davon ab, ob der Bestand in der Literaturdatenbank erfasst ist.
+
+### Bestand erfasst: `corresp`
+
+Ist der Bestand in der Lit-DB als `Archivbestand` angelegt, verweist die Stelle mit `corresp` darauf — ohne `@type`. Im Anzeigetext bleibt die Angabe des Drucks stehen, also auch die Stück- oder Aktensignatur, die in der DB nichts verloren hat:
 
 ```xml
-<bibl type="archival">UB Tübingen, Mn 2/2261</bibl>
+<bibl corresp="kbga-bibls-8059">Nachlaß R. Bultmann, UB Tübingen Mn 2/2356</bibl>
+<bibl corresp="kbga-bibls-8056">EZA Berlin, Best. 7/384</bibl>
 ```
+
+Das ist der Regelfall; welche Bestände erfasst werden, steht unter [Datenbank → Literatur, «Archivbestände und Archivquellen»](../datenbank/literatur.md#archivbestande-und-archivquellen).
+
+### Bestand nicht erfasst: `type="archival"`
+
+Solange kein Bestandseintrag besteht — etwa weil der Druck nur eine Signatur ohne auflösbaren Bestand nennt —, wird die Angabe mit `<bibl type="archival">` ausgezeichnet. Diese Form erhält kein Literatur-Pop-up, weil es keinen Eintrag gibt, auf den es zeigen könnte.
+
+### Die verwahrende Institution wird verlinkt
+
+In beiden Formen bekommt das Archiv, die Bibliothek oder die Kirchenverwaltung, die das Stück verwahrt, ein `<orgName>` mit Verweis ins Akteursregister. Damit ist auch eine Abkürzung aufgelöst, die im Druck nirgends erklärt wird — das Kürzel steht am Akteur:
+
+```xml
+<bibl type="archival"><orgName ref="kbga-actors-8680">StA Marburg</orgName>
+  A 3a/307<hi rend="sup">a</hi>. acc. 1962/12, Nr. 19</bibl>
+<bibl type="archival"><orgName ref="kbga-actors-11156">LKA Bielefeld</orgName>, Best. 5.1, Nr. 53,2</bibl>
+```
+
+Das `<orgName>` umfasst den Namen, wie er im Druck steht, nicht mehr: Signatur, Bestandsangabe und Blattzählung bleiben ausserhalb. Steht der Name über eine Zeile hinaus, umfasst das `<orgName>` ihn trotzdem ganz.
+
+Nicht mit `type="archival"` ausgezeichnet werden verkürzte Wiederholungszitate («Ebd.», «Protokoll, S. 421», «a.a.O., S. 430»), auch wenn sie auf eine Archivalie zurückgreifen, und unpublizierte Manuskripte, deren Verbleib der Druck nicht nennt.
