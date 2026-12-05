@@ -170,16 +170,19 @@ Das ist der Regelfall; welche Bestände erfasst werden, steht unter [Datenbank �
 
 Solange kein Bestandseintrag besteht — etwa weil der Druck nur eine Signatur ohne auflösbaren Bestand nennt —, wird die Angabe mit `<bibl type="archival">` ausgezeichnet. Diese Form erhält kein Literatur-Pop-up, weil es keinen Eintrag gibt, auf den es zeigen könnte.
 
-### Die verwahrende Institution wird verlinkt
+### Die verwahrende Institution bleibt Text
 
-In beiden Formen bekommt das Archiv, die Bibliothek oder die Kirchenverwaltung, die das Stück verwahrt, ein `<orgName>` mit Verweis ins Akteursregister. Damit ist auch eine Abkürzung aufgelöst, die im Druck nirgends erklärt wird — das Kürzel steht am Akteur:
+Das Archiv, die Bibliothek oder die Kirchenverwaltung, die das Stück verwahrt, wird nicht ausgezeichnet. Archive führt die Edition nicht als Akteure, und so steht der Name im Nachweis, wie der Druck ihn nennt:
 
 ```xml
-<bibl type="archival"><orgName ref="kbga-actors-8680">StA Marburg</orgName>
-  A 3a/307<hi rend="sup">a</hi>. acc. 1962/12, Nr. 19</bibl>
-<bibl type="archival"><orgName ref="kbga-actors-11156">LKA Bielefeld</orgName>, Best. 5.1, Nr. 53,2</bibl>
+<bibl type="archival">StA Marburg A 3a/307<hi rend="sup">a</hi>. acc. 1962/12, Nr. 19</bibl>
+<bibl corresp="kbga-bibls-8060">LKA Bielefeld, Best. 5.1, Nr. 53,2</bibl>
 ```
 
-Das `<orgName>` umfasst den Namen, wie er im Druck steht, nicht mehr: Signatur, Bestandsangabe und Blattzählung bleiben ausserhalb. Steht der Name über eine Zeile hinaus, umfasst das `<orgName>` ihn trotzdem ganz.
+Wo ein Bestandseintrag besteht, nennt dessen Pop-up die verwahrende Institution; im Eintrag selbst steht sie als Text, ohne Verweis ins Akteursregister. Eine Abkürzung, die weder der Band in seinem Siglenverzeichnis noch ein Bestandseintrag auflöst, bleibt unaufgelöst.
+
+Eine Ausnahme ist das Evangelische Zentral-Archiv in Berlin. Es bleibt als Akteur geführt, damit das Kürzel «EZA» dort aufgelöst ist, wo der Band es nicht in seinem Siglenverzeichnis erklärt; in zwei Anmerkungen von Bd. 49 trägt es darum ein `<orgName>`. Neben dem Karl Barth-Archiv ist es das einzige Archiv im Akteursregister.
+
+Eine Körperschaft, die im Nachweis nicht als Verwahrort, sondern handelnd vorkommt — als Absenderin eines Schreibens etwa, oder als Urheberin eines Protokolls —, wird wie sonst mit `<orgName>` verwiesen.
 
 Nicht mit `type="archival"` ausgezeichnet werden verkürzte Wiederholungszitate («Ebd.», «Protokoll, S. 421», «a.a.O., S. 430»), auch wenn sie auf eine Archivalie zurückgreifen, und unpublizierte Manuskripte, deren Verbleib der Druck nicht nennt.

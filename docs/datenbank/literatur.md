@@ -193,7 +193,7 @@ Verweise auf einzelne Archivobjekte laufen über die KBA-Verknüpfung mit
 | Bibl Typ | Archivbestand |
 | Provenienz | z.B. Nachlasser (damit kann dieser Eintrag mit einem Akteur verknüpft werden) |
 | Titel | Titel im Archiv |
-| Archiv | Name des Archivs; nach Möglichkeit mit einem Akteur verknüpft, damit das Archiv im Register auffindbar ist und seine Abkürzung dort aufgelöst wird |
+| Archiv | Name des Archivs als Text, nicht mit einem Akteur verknüpft: Archive werden nicht im Akteursregister geführt |
 | URL | Link auf den Bestand oder das Archiv |
 | Signatur | Bestandssignatur (nicht Stück-/Aktensignatur) |
 | Kommentar | intern: woher Titel, Laufzeit und Signatur belegt sind (Findmittel-URL, Vorwort des Bandes). Erscheint nicht in der Ausgabe. |
