@@ -85,6 +85,7 @@ Ausnahmen (keine Auszeichnung als Organisation):
 
 - **Unbestimmte Plural-Kollektive** wie "die" Deutschen oder "das" Volk Israel. "Israel" wird nur dann ausgezeichnet, wenn sicher der heutige Staat oder das antike Nordreich gemeint ist.
 - **Unbestimmte Kollektive von Organisationen**, die es als eigene Organisation nicht gibt: "die" Staaten Westeuropas, die alliierten Armeen, "die" evangelische/katholische/orthodoxe Kirche, die theologischen Fakultäten. Ist aus dem Kontext ersichtlich, dass eine bestimmte, abgrenzbare Organisation gemeint ist, wird doch ausgezeichnet.
+- **Verwahrorte.** Das Archiv, die Bibliothek oder die Kirchenverwaltung, die ein zitiertes Stück verwahrt, wird nicht ausgezeichnet. Verwiesen wird auf den Bestandseintrag in der Literaturdatenbank, nicht zusätzlich auf das Archiv als Körperschaft; in der Edition wird kein Archiv ausser dem Karl Barth-Archiv selbst zum Thema. Zwei Institutionen bleiben darum als Akteure geführt: das **Karl Barth-Archiv**, das in Einleitungen und Vorworten selbst Thema ist, und das **Evangelische Zentral-Archiv, Berlin**, damit das Kürzel «EZA» dort aufgelöst ist, wo der Band es nicht in seinem Siglenverzeichnis erklärt. Kommt eine solche Institution nicht als Verwahrort, sondern handelnd vor — als Absenderin eines Schreibens, als Urheberin eines Protokolls —, wird sie wie jede andere Organisation ausgezeichnet. Zur Form des Nachweises siehe [Querverweise → Archiv-Verweise](querverweise.md#archiv-verweise).
 
 !!! note ""
     Grundregel: Bei nicht eindeutig erkennbarer, abgrenzbarer Institution

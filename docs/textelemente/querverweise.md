@@ -172,7 +172,7 @@ Solange kein Bestandseintrag besteht — etwa weil der Druck nur eine Signatur o
 
 ### Die verwahrende Institution bleibt Text
 
-Das Archiv, die Bibliothek oder die Kirchenverwaltung, die das Stück verwahrt, wird nicht ausgezeichnet. Archive führt die Edition nicht als Akteure, und so steht der Name im Nachweis, wie der Druck ihn nennt:
+Das Archiv, die Bibliothek oder die Kirchenverwaltung, die das Stück verwahrt, wird nicht als Organisation ausgezeichnet — die Regel und ihre zwei Ausnahmen stehen bei [Akteure → Organisation](akteure.md#organisation-orgname). Im Nachweis steht der Name, wie der Druck ihn nennt:
 
 ```xml
 <bibl type="archival">StA Marburg A 3a/307<hi rend="sup">a</hi>. acc. 1962/12, Nr. 19</bibl>
@@ -180,9 +180,5 @@ Das Archiv, die Bibliothek oder die Kirchenverwaltung, die das Stück verwahrt, 
 ```
 
 Wo ein Bestandseintrag besteht, nennt dessen Pop-up die verwahrende Institution; im Eintrag selbst steht sie als Text, ohne Verweis ins Akteursregister. Eine Abkürzung, die weder der Band in seinem Siglenverzeichnis noch ein Bestandseintrag auflöst, bleibt unaufgelöst.
-
-Eine Ausnahme ist das Evangelische Zentral-Archiv in Berlin. Es bleibt als Akteur geführt, damit das Kürzel «EZA» dort aufgelöst ist, wo der Band es nicht in seinem Siglenverzeichnis erklärt; in zwei Anmerkungen von Bd. 49 trägt es darum ein `<orgName>`. Neben dem Karl Barth-Archiv ist es das einzige Archiv im Akteursregister.
-
-Eine Körperschaft, die im Nachweis nicht als Verwahrort, sondern handelnd vorkommt — als Absenderin eines Schreibens etwa, oder als Urheberin eines Protokolls —, wird wie sonst mit `<orgName>` verwiesen.
 
 Nicht mit `type="archival"` ausgezeichnet werden verkürzte Wiederholungszitate («Ebd.», «Protokoll, S. 421», «a.a.O., S. 430»), auch wenn sie auf eine Archivalie zurückgreifen, und unpublizierte Manuskripte, deren Verbleib der Druck nicht nennt.
