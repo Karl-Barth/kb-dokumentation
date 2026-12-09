@@ -59,6 +59,7 @@ repo_name: Karl-Barth/kb-dokumentation
 edit_uri: edit/main/docs/
 nav:
   - Home: index.md
+  - Änderungen: aenderungen.md
   - Textstruktur:
     - Gliederung: textstruktur/gliederung.md
     - Überschriften: textstruktur/ueberschriften.md

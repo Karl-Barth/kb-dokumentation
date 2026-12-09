@@ -52,9 +52,15 @@ Buchseite beginnen. Die Filenummer macht den Verweis eindeutig:
 
 ### Auf einen ganzen Band (Inhaltsseite)
 
+Das Ziel ist die Bandseite; sie öffnet das Inhaltsverzeichnis des Bandes,
+dessen Kennung im Fragment steht (`vol-` und die zweistellige Bandnummer):
+
 ```xml
-<ref type="pub" target="../texts?facet-volume=55">Vorträge und kleinere Arbeiten 1935–1937</ref>
+<ref type="pub" target="../volumes#vol-55">Vorträge und kleinere Arbeiten 1935–1937</ref>
 ```
+
+Die frühere Form `../texts?facet-volume=55` führte nur auf eine gefilterte
+Trefferliste und wird nicht mehr verwendet.
 
 ### Vorwort
 
