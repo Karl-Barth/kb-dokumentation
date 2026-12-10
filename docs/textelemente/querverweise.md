@@ -77,16 +77,29 @@ beginnen mit `pr` (römische Paginierung):
 <ref type="pub" target="#fn_n18">Anm. 18</ref>
 ```
 
-### Seite in einem durch `<div>` geteilten File
+### Seite, die in zwei Files vorkommt
 
-Kommt dieselbe Seitenzahl in zwei `<div>` vor, wird ein `<anchor>` auf
-der zweiten Seite gesetzt und mit der Filenummer + `?id=` angesprungen:
+Beginnt ein File mitten auf einer Seite, so trägt dieselbe Seitenzahl das
+vorangehende und das neue File. Die Suche nach `../volume/NN/pNNN#pNNN`
+findet dann zwei Treffer, kann sich nicht entscheiden und liefert keinen
+Inhalt («the server did not return any content»). Zwei Wege führen weiter.
+
+**Filenummer angeben.** Das ist der eindeutige Weg und der bevorzugte, wenn
+die Stelle in einem bestimmten File steht:
 
 ```xml
-<anchor xml:id="p306b"/>
-<!-- … -->
-<ref type="pub" target="40006?id=p306b">S. 306f.</ref>
+<ref type="pub" target="4009#p018">S. 18</ref>
 ```
+
+**Seitenzahl um eins erhöhen.** Nimmt der Verweis die Folgeseite ohnehin mit,
+genügt deren Seitenzahl; sie kommt nur einmal vor:
+
+```xml
+<ref type="pub" target="../volume/04/p019#p019">S. 18f.</ref>
+```
+
+Die frühere Form mit `<anchor>` und `?id=` wird nicht mehr verwendet: ein
+`<anchor>` ist hier obsolet.
 
 ## Noch nicht publizierte Bände (`type="pub-"`)
 
